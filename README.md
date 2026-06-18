@@ -1,23 +1,27 @@
-# Document Duplicate Check Extension
+# Document Type Reminder
 
 ## English
 
-This extension is designed to detect duplicate incoming documents based on document number and registration date.
+This extension validates the document type when creating outgoing documents.
 
-The validation is performed across the entire database and includes processing of special characters to improve matching accuracy.
+If the "Object Number" field is filled in, the document can only be created when the document type is either **"Letter"** or **"Letter During Construction"**.
 
-As soon as the user enters values into the document number and registration date fields, the extension automatically checks for existing records and displays a notification window if matching documents are found.
+The extension performs validation when the user clicks the **Create** button. If the document type is not specified, an incorrect type is selected, or multiple document types are assigned simultaneously, the creation process is blocked and a warning message is displayed.
 
-The functionality helps prevent duplicate document registration and improves data consistency.
+The validation is based on explicitly configured reference item identifiers and may require adjustment when migrating to another database.
 
 ---
 
 ## Русский
 
-Данное расширение предназначено для проверки входящих документов на дублирование по номеру документа и регистрационной дате.
+Данное расширение предназначено для проверки вида документа при создании исходящих документов.
 
-Проверка выполняется по всей базе данных и учитывает обработку специальных символов для повышения точности поиска совпадений.
+Если заполнено поле **"Номер объекта"**, создание документа разрешается только при указании одного из видов документа:
+- **"Письмо"**
+- **"Письмо в период строительства"**
 
-После заполнения полей номера документа и регистрационной даты расширение автоматически выполняет поиск и выводит уведомление при обнаружении документов с аналогичными данными.
+Проверка выполняется в момент нажатия кнопки **"Создать"**. Если вид документа не указан, указан неверно или одновременно выбраны оба допустимых значения, создание документа блокируется и выводится предупреждение.
 
-Функциональность позволяет предотвратить повторную регистрацию документов и повысить качество ведения базы данных.
+Проверка основана на явно заданных идентификаторах элементов справочника, поэтому при смене базы данных может потребоваться актуализация настроек расширения.
+
+![Визуальное описание](FOR_README.png)
